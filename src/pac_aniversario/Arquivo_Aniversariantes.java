@@ -15,7 +15,7 @@ public class Arquivo_Aniversariantes {
 		this.caminho_ArqLeitura_Alunos=Path.of("src","dados","Aniversariantes_Teste_Alunos.txt");
 		this.caminho_ArqLeitura_Servidores=Path.of("src","dados","Aniversariantes_Teste_Servidores.txt");
 		this.caminho_ArqLeitura_AnoDeUltimaAtualizacao=Path.of("src","dados", "ano_UltimaAtualizacao.txt");
-		this.caminho_ArqImpressao=Path.of("dados","Aniversariantes_no_mes.txt");
+		this.caminho_ArqImpressao=Path.of("src","dados","Aniversariantes_no_mes.txt");
 	}
 	public ArrayList<Aniversariante> ler_Arquivo_Servidores() {
 		Path caminhoArquivo=caminho_ArqLeitura_Servidores;
