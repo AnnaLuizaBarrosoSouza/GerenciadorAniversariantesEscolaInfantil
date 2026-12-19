@@ -1,0 +1,135 @@
+Ana Carneiro Maia do Nascimento,31/10/2023,484610980,Aluno,M1
+Antonella Barcelos dos Santos,22/06/2023,686625588,Aluno,M1
+Bernardo Neres Ribeiro,14/02/2024,802886155,Aluno,M1
+Bernardo Portela Jandre,08/04/2023,996985424,Aluno,M1
+Davi Diniz da Silva,14/01/2024,889124009,Aluno,M1
+Fabio Canellas Guimaraes Junior,06/04/2023,812384404,Aluno,M1
+Gabriel Botelho Pereira,13/09/2023,277312495,Aluno,M1
+Heitor Moura de Novais da Silva,06/10/2023,830257163,Aluno,M1
+Heloisa Meneses dos Santos,11/01/2024,457846287,Aluno,M1
+Isis de Souza Nascimento,10/02/2024,738848898,Aluno,M1
+Liara Dias Lima,16/04/2023,239234747,Aluno,M1
+Lucas de Jesus Figueredo,05/04/2023,234336399,Aluno,M1
+Maria Liz Lopes Xavier,01/08/2023,801455488,Aluno,M1
+Otavio Brunelli da Silva de Souza,10/12/2023,926547941,Aluno,M1
+Rebeca Matos Santos,25/02/2024,348662505,Aluno,M1
+Safira Lisboa Dantas,10/04/2023,843446246,Aluno,M1
+Samuel Amaral Guimaraes da Silva,09/10/2023,947271828,Aluno,M1
+Valentina Melo da Silva,20/04/2023,951848289,Aluno,M1
+Alex de Moraes Carvalho,29/06/2023,510206414,Aluno,M1
+Benicio Monteiro Martins,09/05/2023,850876968,Aluno,M1
+Fabio Miguel Gomes de Freitas,09/02/2024,544447831,Aluno,M1
+Guilherme Aguiar Alexandre,20/02/2024,904097464,Aluno,M1
+Heitor Monteiro Goncalves,23/03/2024,284438375,Aluno,M1
+Lara Sophia Ribeiro Rangel,05/09/2023,666238888,Aluno,M1
+Lucca Martins,05/10/2023,986730017,Aluno,M1
+Maria Sophia de Souza de Moura,28/09/2023,839384532,Aluno,M1
+Mariah Mattos Barreto,01/03/2024,793042195,Aluno,M1
+Matteo da Silva Cecilio,12/08/2023,969294048,Aluno,M1
+Matteo Machado Souza Teodoro,13/11/2023,961798871,Aluno,M1
+Pyetro Reis Castro Rodrigues,09/04/2023,681814626,Aluno,M1
+Sofia Gabriela dos Santos Rodrigues,15/01/2024,522718641,Aluno,M1
+Arthur Vinicius Santos Viana,31/05/2023,700104479,Aluno,M1
+Dhafne Corleth Soares,15/09/2023,436154291,Aluno,M1
+Gael Alves de Brito,15/10/2023,386594169,Aluno,M1
+Heitor Felix Cassiano da Silva,08/04/2023,880045793,Aluno,M1
+Joao Pedro Ferreira Dantas,08/05/2023,339539979,Aluno,M1
+Lohan Bastos de Azevedo,31/05/2023,833030833,Aluno,M1
+Maria Elisa Domingos dos Santos,06/07/2023,667564069,Aluno,M1
+Maria Lia Gonzaga,09/05/2023,612845445,Aluno,M1
+Maria Luisa Coelho Santos,25/10/2023,178280298,Aluno,M1
+Noah Ferreira Lapa,30/05/2023,130613851,Aluno,M1
+Paulo Levi da Costa Santos,14/12/2023,338582035,Aluno,M1
+Pedro Henrique Santos Silva,06/02/2024,187332491,Aluno,M1
+Ana Julia Gomes Macedo,25/01/2023,109017226,Aluno,M2
+Anna Lara Goncalves Ferreira,20/12/2022,299049829,Aluno,M2
+Aylla Vitoria Valeriano da Silva Nunes,04/09/2022,277071780,Aluno,M2
+Emanuel Barreto Santos,19/01/2023,442462462,Aluno,M2
+Eva Pires Muniz da Silva,28/01/2023,824202483,Aluno,M2
+Isabella da Silva Oliveira,25/06/2022,840743188,Aluno,M2
+Kayo Ferreira Pinto Barbosa,17/09/2022,381033053,Aluno,M2
+Lucca Martins Azevedo,04/02/2023,579124403,Aluno,M2
+Manuela de Figueiredo Santos,20/10/2022,135240978,Aluno,M2
+Marcos Anthony Cerqueira de Santana,21/05/2022,486117089,Aluno,M2
+Ryan Rodrigues Moraes,18/08/2022,710025102,Aluno,M2
+Theo Clen de Soyza,01/06/2022,168954592,Aluno,M2
+Yasmin Lourenco Dutra,12/01/2023,996741328,Aluno,M2
+Anna Liz Lopes,16/08/2022,737964708,Aluno,M2
+Clara Gomes Cordeiro,01/06/2022,330980835,Aluno,M2
+Danillo Samuel dos Santos,27/09/2022,579043972,Aluno,M2
+Deivid de Souza Silva,04/04/2022,699434542,Aluno,M2
+Felipe Gael Rodrigues Ferreira Magalhaes,16/08/2022,245559300,Aluno,M2
+Lorenzo Miguel Gomes da silva de Souza,20/08/2022,747269760,Aluno,M2
+Lua Rangel da Silva,09/09/2022,628124825,Aluno,M2
+Pedro Emanuell Neto Fernandes,07/02/2023,975043811,Aluno,M2
+Rhavi Diniz da Silva,10/06/2022,883749502,Aluno,M2
+Anna Heloisa do Carmo Baptsita,12/06/2022,242048308,Aluno,M2
+Henry Soares Benassuly,22/02/2023,622390083,Aluno,M2
+Henry Yuri Marins Melo,11/01/2023,166068106,Aluno,M2
+Isaac Nunes de Brito Ramos Ribeiro,30/06/2022,840476433,Aluno,M2
+Isadora Freitas de Souza Lessa,16/11/2022,834590838,Aluno,M2
+Kamily de Almeida Costa Payer,30/10/2022,310601831,Aluno,M2
+Maria Sophia Ribeiro,22/02/2023,544774772,Aluno,M2
+Mariah Machado Correa,07/08/2022,278990455,Aluno,M2
+Pedro Henryke Pereira de Oliveira,26/12/2022,400499603,Aluno,M2
+Ravi Fernandes Magalhaes,13/12/2022,227060843,Aluno,M2
+Stella Gomes Pereira,06/04/2022,998154639,Aluno,M2
+Valentina Alfaro Lima de Melo,13/10/2022,375931284,Aluno,M2
+Valentina da Silva Martins,14/02/2023,168790465,Aluno,M2
+Vallentina Gomes Silva,19/02/2023,937481982,Aluno,M2
+Agatha Martins Azevedo,30/04/2021,149407210,Aluno,P1
+Allyce Mara Clemente Fortunato,04/06/2021,479267455,Aluno,P1
+Ana Luiza Tavares Ferreira,10/02/2022,755296046,Aluno,P1
+Anna Liz Martins Pereira,02/02/2022,880397464,Aluno,P1
+Aquiles Schneider Rielage dos Santos,18/02/2022,794348238,Aluno,P1
+Arthur Goncalves Justo,06/07/2021,383763688,Aluno,P1
+Cecilia Bispo Rodrigues,16/09/2021,895911436,Aluno,P1
+Eloah de Oliveira Carmo da Motta,23/06/2021,692408225,Aluno,P1
+Ester Araujo de Souza,08/08/2021,143118196,Aluno,P1
+Ester Carneiro Maia do Nascimento,23/09/2021,249234668,Aluno,P1
+Heitor Levi Lima de Oliveira dos Santos,30/03/2022,369784077,Aluno,P1
+Theodoro Barbosa Carvalho Dias,13/04/2021,787338632,Aluno,P1
+Anthony Carvalho Ferreira,12/03/2022,407657484,Aluno,P1
+Antonella Valentina Oliveira,14/04/2021,298817673,Aluno,P1
+Aylla Emanuelle Barreto Batista,03/08/2021,348868295,Aluno,P1
+Eliza Marques Ribeiro,02/07/2021,365452308,Aluno,P1
+Giovanna de Oliveira Borges,02/08/2021,742885570,Aluno,P1
+Hanna  Prodencino de Almeida,27/10/2021,487325087,Aluno,P1
+Henry Reis da Silva,05/07/2021,295262452,Aluno,P1
+Joao Guilherme de Mello Fontes,14/07/2021,567338061,Aluno,P1
+Jose Guilherme Almeida da Silva Assis,01/10/2021,530248545,Aluno,P1
+Maite Heloah Cavalcanti Alves,05/08/2021,494638359,Aluno,P1
+Marya Clara Canema,08/11/2021,556852491,Aluno,P1
+Noah de Azevedo Pinto,02/06/2021,397184990,Aluno,P1
+Rafael Moreira Dias,15/05/2021,609844234,Aluno,P1
+Amanda Guilherme Pereira da Silva,16/11/2021,409604928,Aluno,P1
+Anthonny Mariano Marins,21/06/2021,325940378,Aluno,P1
+Emanuel Almeida Lima,25/05/2021,352054211,Aluno,P1
+Heitor Nunes Rosa Machado,09/05/2021,582466449,Aluno,P1
+Heitor Soares Benassuly,24/12/2021,152634353,Aluno,P1
+Helena Mariano Laurindo,24/09/2021,215773681,Aluno,P1
+Kyara Gabrielly da Silva Mansur,01/09/2021,909114960,Aluno,P1
+Lavinia Alves dos Anjos,28/03/2022,966772029,Aluno,P1
+Liz Maria Mendes Oliveira Lima,28/01/2022,770180585,Aluno,P1
+Maria Alyce da Silva Gomes,15/09/2021,659554997,Aluno,P1
+Maria Liz Soares dos Santos,13/11/2021,600542677,Aluno,P1
+Olivia Cavalcanti de Albuquerque,10/01/2022,966946123,Aluno,P1
+Theo Barbosa Ascenciano,28/03/2022,888405556,Aluno,P1
+Valentina Alves de Souza,12/07/2021,149411533,Aluno,P1
+Wladimir Henrique Victor Silva de Souza,15/12/2021,444094888,Aluno,P1
+Anna Julia de Souza Moraes Gomes,15/08/2020,557434090,Aluno,P2
+Derick Correa de Oliveira,07/01/2021,544634192,Aluno,P2
+Eloa Souza Santana,06/03/2021,186914203,Aluno,P2
+Eloah Portela Jandre,12/05/2020,299117490,Aluno,P2
+Emanuel Bento Silva de Carvalho,02/08/2020,579939851,Aluno,P2
+Guilherme da Silva Costa,30/07/2020,187071414,Aluno,P2
+Heitor Oliveira da Silva,31/07/2020,648584456,Aluno,P2
+Isabelly Renata Souza Goncalves,21/07/2020,404014494,Aluno,P2
+Joana Guimaraes Riguette,10/02/2021,309144496,Aluno,P2
+Joao Guilherme Brunelli Silva de Souza,30/08/2020,238099342,Aluno,P2
+Jose Francisco Portugal de Oliveira,25/01/2021,766368327,Aluno,P2
+Lais Diniz da Silva,11/04/2020,957819951,Aluno,P2
+Maria Alicia Azevedo Oliveira,16/07/2020,986484731,Aluno,P2
+Matheus Pires Carvalho Crespo,06/03/2021,271173969,Aluno,P2
+Milena Costa Santos,08/10/2020,130668941,Aluno,P2
+Noah Amorim Pimentel,22/06/2020,778368565,Aluno,P2

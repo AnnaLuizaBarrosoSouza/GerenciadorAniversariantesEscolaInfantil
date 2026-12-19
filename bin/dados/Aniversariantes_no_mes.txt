@@ -1,0 +1,7 @@
+	Mes conferido: 7
+	Nome						Data de Aniversario		Matricula		Papel
+	(X)                        Bartolomeu Souza		04/07/2020		239853174		Aluno
+	(X)                        Bernadete Araujo		06/07/1977		    45317		Servidor
+	( )                           Claudia Moura		12/07/1980		    92684		Servidor
+	( )              Beatriz Stephanie da Silva		13/07/2021		648936644		Aluno
+	( )                              Escola ABC		31/07/2014		 97541273		Escola
