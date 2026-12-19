@@ -1,4 +1,4 @@
-\#Gerenciador de Aniversariantes de uma Escola Infantil
+\# Gerenciador de Aniversariantes de uma Escola Infantil
 
 
 
@@ -10,7 +10,7 @@ alteração.
 
 
 
-\#Conhecimentos praticados
+\# Conhecimentos praticados
 
 * Coleções de dados dinâmicas;
 * Herança;
